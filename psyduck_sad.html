@@ -1,0 +1,40 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="styles.css">
+    <meta charset="UTF-8">
+    <title>psyduck wiki</title>
+</head>
+
+<body class="normal">
+
+<h1 style="text-align:center;font-size:60px;">Make Psyduck Happy</h1>
+<h2>Click Psyduck 10 times to make him happy!</h2>
+
+<img id="img6" src="https://i.pinimg.com/736x/12/e6/c0/12e6c092c1d54dabb156e33a64ac00cd.jpg" onclick="changeImage()">
+
+<img id="img7" src="https://i.pinimg.com/736x/25/08/f4/2508f41efb969b6f8d72a09518358735.jpg" style="display:none;">
+
+<script>
+let transformed = false;
+let clicks = 0;
+
+function changeImage() {
+    if (transformed) return;
+
+    clicks++;
+
+    if (clicks >= 10) {
+        document.getElementById("img6").src =
+        document.getElementById("img7").src;
+
+        transformed = true;
+
+        document.getElementById("img6").onclick = null;
+    }
+}
+</script>
+
+</body>
+</html>
